@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local datasets and generated outputs
+data/
+datasets/
+runs/
+checkpoints/
+models/
+manifests/
+output/
+outputs/
+figures/
+
+# Editor and OS files
+.DS_Store
+.vscode/
+.idea/
+
+# Credentials and local configuration
+.env
+*.key
+*.pem

@@ -1,0 +1,11 @@
+image_path,label,dataset,source_video,source_identity,manipulation
+images/a.jpg,0,Demo,video_a,identity_a,real
+images/b.jpg,1,Demo,video_b,identity_b,swap
+images/c.jpg,0,Demo,video_c,identity_c,real
+images/d.jpg,1,Demo,video_d,identity_d,swap
+images/e.jpg,0,Demo,video_e,identity_e,real
+images/f.jpg,1,Demo,video_f,identity_f,swap
+images/g.jpg,0,Demo,video_g,identity_g,real
+images/h.jpg,1,Demo,video_h,identity_h,swap
+images/i.jpg,0,Demo,video_i,identity_i,real
+images/j.jpg,1,Demo,video_j,identity_j,swap

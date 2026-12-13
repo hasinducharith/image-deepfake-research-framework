@@ -1,0 +1,3 @@
+video_path,label,dataset,source_video,canonical_source_video,source_identity,target_identity,manipulation
+/path/to/real_video.mp4,0,FaceForensics,real_video_001,youtube_video_001,identity_001,,real
+/path/to/fake_video.mp4,1,FaceForensics,fake_video_001,youtube_video_001,identity_002,identity_001,Deepfakes
